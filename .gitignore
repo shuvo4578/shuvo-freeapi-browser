@@ -1,0 +1,33 @@
+# Browser sessions, cookies, and secrets
+cookies.json
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+server.pid
+.run/
+
+# Android / Gradle output
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+*.apk
+*.aab
+*.jks
+*.keystore
+freeapi-debug.jks
+
+# Python cache and output
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Editor / OS
+.DS_Store

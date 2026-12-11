@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Freeapi Browser</string>
+    <string name="add_profile">Add profile</string>
+    <string name="open">Open</string>
+    <string name="rename">Rename</string>
+    <string name="delete">Delete</string>
+    <string name="start_server">Start API server</string>
+    <string name="stop_server">Stop API server</string>
+    <string name="copy">Copy</string>
+    <string name="api_key_value">API key</string>
+    <string name="api_key_copied">API key copied</string>
+    <string name="url_copied">API URL copied</string>
+    <string name="test">Test</string>
+    <string name="model_copied">Model name copied</string>
+    <string name="models_summary">15 model names</string>
+    <string name="models">Models</string>
+    <string name="models_title">Model names in this app</string>
+    <string name="models_message">sonnet-5.5-low, sonnet-5.5-medium, sonnet-5.5-high, sonnet-5.5-extra, sonnet-5.5-max\n\nsonnet-5-low, sonnet-5-medium, sonnet-5-high, sonnet-5-extra, sonnet-5-max\n\nhaiku-5.5-low, haiku-5.5-medium, haiku-5.5-high, haiku-5.5-extra, haiku-5.5-max</string>
+    <string name="account_log_title">Account request log</string>
+    <string name="account_log_empty">No account requests yet</string>
+    <string name="starting_server">Starting…</string>
+    <string name="stopping_server">Stopping…</string>
+    <string name="profile_name_hint">Profile name</string>
+    <string name="permission_title">Website permission</string>
+    <string name="permission_message">%1$s wants access to %2$s.</string>
+    <string name="media_title">Camera or microphone</string>
+    <string name="media_message">%1$s wants to use the requested camera or microphone.</string>
+    <string name="allow">Allow</string>
+    <string name="block">Block</string>
+    <string name="login_detected">Claude login detected for this profile.</string>
+    <string name="login_lost">Claude login is no longer active in this profile.</string>
+    <string name="reload">Reload</string>
+    <string name="reload_page">Reload page</string>
+    <string name="restart_page">Restart page</string>
+    <string name="page_load_failed">Page could not be loaded</string>
+    <string name="retry">Retry</string>
+    <string name="stop_loading">Stop loading</string>
+    <string name="open_claude">Open claude.ai</string>
+    <string name="open_google">Open Google sign-in</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="close_window">Close window</string>
+    <string name="tabs">Profiles</string>
+    <string name="new_tab">New tab</string>
+    <string name="popup_title">Sign-in window</string>
+    <string name="address_hint">Search or enter address</string>
+</resources>

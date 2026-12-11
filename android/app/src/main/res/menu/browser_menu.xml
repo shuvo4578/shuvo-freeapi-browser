@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menuReload"
+        android:title="@string/reload" />
+    <item
+        android:id="@+id/menuRestart"
+        android:title="@string/restart_page" />
+    <item
+        android:id="@+id/menuClaude"
+        android:title="@string/open_claude" />
+    <item
+        android:id="@+id/menuGoogle"
+        android:title="@string/open_google" />
+    <item
+        android:id="@+id/menuDashboard"
+        android:title="@string/dashboard" />
+    <item
+        android:id="@+id/menuClose"
+        android:title="@string/close_window" />
+</menu>
